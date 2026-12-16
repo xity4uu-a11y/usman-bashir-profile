@@ -1,28 +1,29 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
+import { JetBrains_Mono, Space_Grotesk, Syne } from "next/font/google";
 import "./globals.css";
 
-const instrumentSerif = Instrument_Serif({
-  weight: "400",
-  style: ["normal", "italic"],
+const syne = Syne({
+  weight: ["600", "700", "800"],
   subsets: ["latin"],
-  variable: "--font-instrument-serif",
+  variable: "--font-syne",
 });
 
-const inter = Inter({
+const spaceGrotesk = Space_Grotesk({
+  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-space-grotesk",
 });
 
 const jetbrainsMono = JetBrains_Mono({
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
   variable: "--font-jetbrains-mono",
 });
 
 export const metadata: Metadata = {
-  title: "Usman Bashir — CEO, BrakeTime Corner Market | Investor & Operator",
+  title: "USMAN BASHIR — CEO, BrakeTime Corner Market | Shark Tank Pakistan",
   description:
-    "Executive profile of Usman Bashir: CEO and Co-Owner of BrakeTime Corner Market (BTCM), commercial real estate operator across 15+ U.S. states, and investor on Shark Tank Pakistan.",
+    "Houston to Karachi. 300+ U.S. convenience stores and travel plazas, 500+ Karachi operations team, commercial real estate, and Shark Tank Pakistan.",
 };
 
 export default function RootLayout({
@@ -31,9 +32,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${instrumentSerif.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${syne.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="font-sans antialiased selection:bg-[#0e1116] selection:text-[#f4f1ea]">
+      <body className="font-sans antialiased selection:bg-[#f59e0b] selection:text-[#050608]">
         {children}
       </body>
     </html>
