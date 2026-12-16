@@ -268,9 +268,9 @@ export function UsmanProfileClient() {
             </span>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-7">
-              <h1 className="font-display text-5xl font-extrabold uppercase leading-[0.94] tracking-[-0.03em] text-white sm:text-7xl lg:text-[84px]">
+          <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="min-w-0 lg:col-span-7">
+              <h1 className="font-display text-4xl font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-white sm:text-5xl lg:text-[54px] xl:text-[62px]">
                 300+ STORES.
                 <br />
                 <span className="text-[#f59e0b]">ZERO</span> SHORTCUTS.
